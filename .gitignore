@@ -1,0 +1,16 @@
+# Financial data
+*.db
+*.sqlite
+*.sqlite3
+backups/
+SFinance/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
